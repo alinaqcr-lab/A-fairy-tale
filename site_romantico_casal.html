@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amor Entre Máscaras</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      font-family: 'Playfair Display', serif;
+      background-color: #0d0d0d;
+      color: #f5f5f5;
+      text-align: center;
+      overflow-x: hidden;
+      position: relative;
+    }
+    /* Menu fixo */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.8);
+      backdrop-filter: blur(6px);
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      padding: 14px 0;
+      z-index: 10;
+    }
+    nav a {
+      color: #e6c17d;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #fff;
+    }
+    .hearts {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      z-index: 0;
+      pointer-events: none;
+    }
+    .heart {
+      position: absolute;
+      color: rgba(230,193,125,0.6);
+      font-size: 20px;
+      animation: float 10s linear infinite;
+    }
+    @keyframes float {
+      0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+      10% { opacity: 1; }
+      100% { transform: translateY(-10vh) scale(1.2); opacity: 0; }
+    }
+    header {
+      padding: 120px 20px 40px;
+      background: linear-gradient(180deg, rgba(0,0,0,0.9), transparent);
+      animation: fadeIn 2s ease;
+      position: relative;
+      z-index: 1;
+    }
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 4rem;
+      color: #e6c17d;
+      margin-bottom: 10px;
+    }
+    p.subtitle {
+      font-size: 1.3rem;
+      font-style: italic;
+      color: #d8d8d8;
+      animation: fadeIn 3s ease;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+      animation: fadeInUp 2s ease;
+      position: relative;
+      z-index: 1;
+    }
+    .image-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+    .image-grid img {
+      width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(230, 193, 125, 0.4);
+      transition: transform 0.4s ease;
+    }
+    .image-grid img:hover {
+      transform: scale(1.05);
+    }
+    .quote {
+      font-size: 1.5rem;
+      font-style: italic;
+      color: #e6c17d;
+      margin: 60px 0;
+      animation: fadeIn 4s ease;
+    }
+    .story-button {
+      display: inline-block;
+      background-color: #e6c17d;
+      color: #0d0d0d;
+      font-weight: bold;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 30px;
+      transition: background 0.3s ease, transform 0.3s ease;
+    }
+    .story-button:hover {
+      background-color: #d1ad6f;
+      transform: scale(1.05);
+    }
+    footer {
+      padding: 30px;
+      background: rgba(0,0,0,0.7);
+      font-size: 0.9rem;
+      color: #b3b3b3;
+      animation: fadeIn 5s ease;
+      position: relative;
+      z-index: 1;
+    }
+    .letter {
+      background: rgba(255,255,255,0.05);
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 0 10px rgba(230,193,125,0.2);
+      margin-top: 40px;
+      font-style: italic;
+      line-height: 1.8;
+      color: #f0e6d2;
+    }
+    .signature {
+      margin-top: 20px;
+      color: #e6c17d;
+      font-family: 'Great Vibes', cursive;
+      font-size: 2rem;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(40px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#topo">Início</a>
+    <a href="#historia">História</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#carta">Carta</a>
+  </nav>
+
+  <div class="hearts" id="hearts"></div>
+
+  <audio autoplay loop>
+    <source src="https://cdn.pixabay.com/audio/2022/03/30/audio_7b67c58b6c.mp3" type="audio/mpeg">
+    Seu navegador não suporta áudio.
+  </audio>
+
+  <header id="topo">
+    <h1>Amor Entre Máscaras</h1>
+    <p class="subtitle">Quando o heróico e o misterioso se encontram no coração</p>
+  </header>
+
+  <section>
+    <p>Um amor que atravessa mundos — entre a coragem da Batgirl, o coração do Homem-Aranha e o drama do Fantasma da Ópera. Duas almas que se reconhecem mesmo por trás das máscaras, unidas pela força e pela paixão.</p>
+
+    <div class="image-grid">
+      <img src="https://upload.wikimedia.org/wikipedia/en/1/1a/Batgirl_Barbara_Gordon_DC_Rebirth.png" alt="Batgirl">
+      <img src="https://upload.wikimedia.org/wikipedia/en/0/0c/Spiderman50.jpg" alt="Homem-Aranha">
+      <img src="https://upload.wikimedia.org/wikipedia/en/2/28/Phantom_of_the_Opera_poster.jpg" alt="Fantasma da Ópera">
+    </div>
+
+    <div class="quote">“Por trás de cada máscara, existe um coração que ama em silêncio.”</div>
+
+    <a href="#historia" class="story-button">Nossa História</a>
+  </section>
+
+  <section id="historia">
+    <h2 style="font-family: 'Great Vibes', cursive; color: #e6c17d; font-size: 3rem; margin-top: 60px;">Nossa História</h2>
+    <p style="max-width: 800px; margin: 20px auto; line-height: 1.8;">Eles se encontraram entre universos, cada um carregando sua própria máscara, suas cicatrizes e seus sonhos. No início, era o acaso; depois, o destino. E em cada conversa, um novo capítulo, em cada toque, uma promessa silenciosa. Assim nasceu o amor entre heróis — forte, intenso e eterno.</p>
+  </section>
+
+  <section id="galeria">
+    <h2 style="font-family: 'Great Vibes', cursive; color: #e6c17d; font-size: 3rem; margin-top: 60px;">Nossa Galeria</h2>
+    <div class="image-grid">
+      <img src="https://cdn.pixabay.com/photo/2017/01/14/12/59/couple-1979272_1280.jpg" alt="Casal 1">
+      <img src="https://cdn.pixabay.com/photo/2016/11/29/05/08/adult-1867093_1280.jpg" alt="Casal 2">
+      <img src="https://cdn.pixabay.com/photo/2016/08/30/08/13/love-1636905_1280.jpg" alt="Casal 3">
+    </div>
+    <p style="margin-top:20px; font-size:0.9rem; color:#b3b3b3;">(Substitua as imagens pelos links das suas fotos para personalizar sua galeria 💕)</p>
+  </section>
+
+  <section id="carta">
+    <h2 style="font-family: 'Great Vibes', cursive; color: #e6c17d; font-size: 3rem; margin-top: 60px;">Carta de Amor</h2>
+    <div class="letter">
+      <p>Meu amor,</p>
+      <p>Entre tantas histórias, a nossa é a que mais me encanta. Quando penso em nós, vejo coragem, doçura e um destino que insiste em nos unir. Você é o meu herói e a minha melodia, o toque suave que acalma e o fogo que desperta.</p>
+      <p>Mesmo por trás das máscaras, nossos corações se encontram — e é lá, no silêncio entre os olhares, que mora o verdadeiro amor.</p>
+      <p class="signature">Com amor eterno,<br>Batgirl &amp; Aranha</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Com amor — inspirado por Batgirl, Homem-Aranha e o Fantasma da Ópera.</p>
+  </footer>
+
+  <script>
+    // Corações flutuantes
+    const heartsContainer = document.getElementById('hearts');
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.textContent = '❤';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.fontSize = 10 + Math.random() * 30 + 'px';
+      heart.style.animationDuration = 6 + Math.random() * 4 + 's';
+      heartsContainer.appendChild(heart);
+      setTimeout(() => {
+        heart.remove();
+      }, 10000);
+    }
+    setInterval(createHeart, 600);
+  </script>
+</body>
+</html>
